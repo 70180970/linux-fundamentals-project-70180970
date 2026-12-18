@@ -1,0 +1,7 @@
+.git
+*.pem
+.env
+*.log
+evidence/
+scripts/
+README.md
